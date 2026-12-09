@@ -1,0 +1,72 @@
+# Visual Studio
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.VC.VC.opendb
+
+# Build directories
+/out/
+/build/
+/build-*/
+/cmake-build-*/
+/Debug/
+/Release/
+/x64/
+/x86/
+
+# CMake generated files
+CMakeCache.txt
+CMakeFiles/
+CMakeScripts/
+cmake_install.cmake
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+CMakeUserPresets.json
+Makefile
+build.ninja
+.ninja_deps
+.ninja_log
+
+# Generated Visual Studio project files
+*.sln
+*.vcxproj
+*.vcxproj.filters
+
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.lib
+*.obj
+*.o
+*.a
+*.so
+
+# Debug and intermediate files
+*.pdb
+*.ilk
+*.idb
+*.ipch
+*.pch
+*.tlog
+*.exp
+*.res
+*.iobj
+*.ipdb
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Windows system files
+Thumbs.db
+Desktop.ini
+
+# vcpkg local dependencies
+vcpkg_installed/
