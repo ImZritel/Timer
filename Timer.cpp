@@ -12,6 +12,8 @@
 #include <cstdint>
 #include <random>
 
+#include "resources/resource.h"
+
 using namespace std::chrono;
 using Clock = steady_clock;
 
@@ -1243,6 +1245,10 @@ bool RegisterWindowClasses() {
     mainClass.lpszClassName = L"RetroTimerWindow";
     mainClass.hCursor = LoadCursorW(nullptr, IDC_ARROW);
     mainClass.hbrBackground = hBackground;
+    mainClass.hIcon = LoadIconW(
+        hInstance,
+        MAKEINTRESOURCEW(IDI_APP_ICON)
+    );
 
     if (!RegisterClassW(&mainClass))
         return false;

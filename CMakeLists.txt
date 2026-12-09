@@ -5,7 +5,12 @@ project(Timer LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD 17)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
-add_executable(Timer WIN32 Timer.cpp)
+add_executable(
+    Timer WIN32 
+    Timer.cpp 
+    resources/resource.rc
+    resources/resource.h
+)
 
 target_compile_definitions(Timer PRIVATE
     UNICODE
